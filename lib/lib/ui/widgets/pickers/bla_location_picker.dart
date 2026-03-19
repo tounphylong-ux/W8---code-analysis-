@@ -18,6 +18,7 @@ class BlaLocationPicker extends StatefulWidget {
 }
 
 class _BlaLocationPickerState extends State<BlaLocationPicker> {
+  
   String currentSearchText = "";
 
   void onTap(Location location) {
